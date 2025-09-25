@@ -1,0 +1,13 @@
+month,kwh,cost,peak_kwh,offpeak_kwh,household_size,region,tariff
+2024-01,320,70,120,200,3,EU,Standard
+2024-02,300,66,110,190,3,EU,Standard
+2024-03,340,74,130,210,3,EU,Standard
+2024-04,360,78,140,220,3,EU,Standard
+2024-05,380,82,150,230,3,EU,Standard
+2024-06,410,90,170,240,3,EU,Standard
+2024-07,430,95,180,250,3,EU,Standard
+2024-08,420,93,175,245,3,EU,Standard
+2024-09,370,84,145,225,3,EU,Standard
+2024-10,350,80,135,215,3,EU,Standard
+2024-11,330,72,125,205,3,EU,Standard
+2024-12,310,68,115,195,3,EU,Standard
